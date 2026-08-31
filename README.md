@@ -1,20 +1,20 @@
 # Árvores Binárias de Busca (ABB) - Estrutura de Dados
 
 **Autor(a):** Letícia Moro
-**Instituição:** Universidade Tecnológica Federal do Paraná (UTFPR) - Câmpus Medianeira[cite: 2]
+**Instituição:** Universidade Tecnológica Federal do Paraná (UTFPR) - Câmpus Medianeira
 
-Este repositório contém a implementação em **C** das funções solicitadas na Lista de Exercícios de Árvores e Grafos[cite: 2].
+Este repositório contém a implementação em **C** das funções solicitadas na Lista de Exercícios de Árvores e Grafos.
 
 ## Funções Implementadas
 
-As seguintes operações foram desenvolvidas conforme as solicitações dos exercicios [cite: 2]:
+As seguintes operações foram desenvolvidas conforme as solicitações dos exercicios:
 
-1. **Quantidade de Nós Internos** (`quantidadeNohsInternos`)[cite: 2]
-2. **Igualdade entre Árvores** (`iguais`)[cite: 2]
-3. **Árvore Estritamente Binária** (`estritamenteBinaria`)[cite: 2]
-4. **Espelhamento de Árvore** (`espelho`)[cite: 2]
-5. **Árvore Balanceada** (`balanceada`)[cite: 2]
-6. **Verificação de Árvore Binária de Busca** (`isABB`)[cite: 2]
+1. **Quantidade de Nós Internos** (`quantidadeNohsInternos`)
+2. **Igualdade entre Árvores** (`iguais`)
+3. **Árvore Estritamente Binária** (`estritamenteBinaria`)
+4. **Espelhamento de Árvore** (`espelho`)
+5. **Árvore Balanceada** (`balanceada`)
+6. **Verificação de Árvore Binária de Busca** (`isABB`)
 
 ## Como compilar e executar
 
@@ -55,6 +55,7 @@ A arvore e uma ABB? 1
 |         +----6 -                     
 |    +----7 -                
 +----8 - 
+```
 
 ### Captura de Tela
 
