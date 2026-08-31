@@ -23,7 +23,7 @@ O projeto pode ser facilmente compilado via GCC:
 gcc ExemploArvoreInteiros.c -o ExemploArvoreInteiros
 ./ExemploArvoreInteiros
 
-
+```
 ## Provas de Execução
 
 Para comprovar o funcionamento fora do ambiente de desenvolvimento (VS Code), abaixo estão os resultados da compilação e execução.
